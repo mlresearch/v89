@@ -37,6 +37,7 @@ author:
   family: Berezutskaya
 - given: Eva
   family: Borne
+  prefix: van den
 - given: Yaǧmur
   family: Güçlütürk
 - given: Max
@@ -45,6 +46,7 @@ author:
   family: Maris
 - given: Marcel
   family: Gerven
+  prefix: van
 date: 2019-04-11
 address: 
 publisher: PMLR
