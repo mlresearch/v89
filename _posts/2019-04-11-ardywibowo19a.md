@@ -8,7 +8,7 @@ abstract: Emerging wearable sensors have enabled the unprecedented ability to co
   This power-efficient sensing scheme can be achieved by deciding which group of sensors
   to use at a given time, requiring an accurate characterization of the trade-off
   between sensor energy usage and the uncertainty in ignoring certain sensor signals
-  while monitor- ing. To address this challenge in the context of activity monitoring,
+  while monitoring. To address this challenge in the context of activity monitoring,
   we have designed an adaptive activity monitoring framework. We first propose a switching
   Gaussian process to model the observed sensor signals emitting from the underlying
   activity states. To efficiently compute the Gaussian process model likelihood and
