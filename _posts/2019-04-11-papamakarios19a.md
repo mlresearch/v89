@@ -40,6 +40,8 @@ issued:
   - 4
   - 11
 pdf: http://proceedings.mlr.press/v89/papamakarios19a/papamakarios19a.pdf
-extras: []
+extras:
+- label: Supplementary ZIP
+  link: http://proceedings.mlr.press/v89/papamakarios19a/papamakarios19a-supp.zip
 # Format based on citeproc: http://blog.martinfenner.org/2013/07/30/citeproc-yaml-for-bibliographies/
 ---
